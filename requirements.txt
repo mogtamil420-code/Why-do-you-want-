@@ -1,0 +1,4 @@
+pyrogram==2.0.106
+tgcrypto==1.2.5
+yt-dlp>=2024.01.01
+aiohttp==3.9.3
