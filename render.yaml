@@ -1,0 +1,21 @@
+services:
+  - type: worker
+    name: telegram-media-downloader-bot
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
+    plan: starter
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: YTDLP_COOKIES
+        sync: false
+      - key: MAX_CONCURRENT_DOWNLOADS
+        value: "3"
+      - key: ALLOWED_USERS
+        sync: false
