@@ -1,11 +1,12 @@
 services:
-  - type: worker
-    name: telegram-media-downloader-bot
+  - type: web
+    name: gezx-downloader-bot
     env: docker
+    plan: free
     dockerfilePath: ./Dockerfile
     dockerContext: .
     autoDeploy: true
-    plan: starter
+    healthCheckPath: /health
     envVars:
       - key: API_ID
         sync: false
